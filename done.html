@@ -36,6 +36,86 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
+            /* subtle glassmorphism effect (koen) */
+            backdrop-filter: blur(6px) saturate(140%);
+            -webkit-backdrop-filter: blur(6px) saturate(140%);
+        }
+
+        main {
+            background: rgba(34, 40, 49, 0.75);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            border-radius: 24px;
+            padding: 2.5rem 2.5rem 2rem 2.5rem;
+            margin-top: 2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 420px;
+            width: 90vw;
+            z-index: 2;
+            border: 1.5px solid rgba(255,255,255,0.12);
+        }
+
+        h1 {
+            font-size: 2.7em;
+            font-family: 'Poppins', Arial, sans-serif;
+            text-align: center;
+            margin-bottom: 18px;
+            letter-spacing: 0.02em;
+            font-weight: 700;
+            line-height: 1.1;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #00ffb8 0%, #45b7d1 40%, #ff6b6b 100%);
+            background-size: 200%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradient 4s ease-in-out infinite;
+            font-weight: 800;
+        }
+
+        .white-text {
+            color: #f5f8fc;
+            font-weight: 700;
+        }
+
+        .dc {
+            margin-top: 1.5rem;
+            height: 54px;
+            color: #fff;
+            cursor: pointer;
+            position: relative;
+            z-index: 1;
+            font-family: 'Poppins', 'Roboto', 'greycliff-cf', sans-serif;
+            font-weight: 700;
+            border: none;
+            outline: none;
+            background: linear-gradient(90deg, #1966D2 0%, #45b7d1 100%);
+            border-radius: 12px;
+            min-width: 220px;
+            padding: 0.85rem 2.2rem;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 24px 0 rgba(25,102,210,0.15);
+            transition: transform 0.18s cubic-bezier(.4,2,.6,1), box-shadow 0.18s;
+        }
+        .dc:hover {
+            transform: translateY(-2px) scale(1.04);
+            box-shadow: 0 8px 32px 0 rgba(25,102,210,0.22);
+        }
+        .dc:active {
+            transform: scale(0.98);
+        }
+
+        /* Add a subtle fade-in animation for the main content */
+        main, h1, .dc {
+            opacity: 0;
+            animation: fadein 1.2s cubic-bezier(.77,0,.18,1) 1.2s forwards;
+        }
+        @keyframes fadein {
+            from { opacity: 0; transform: translateY(30px);}
+            to { opacity: 1; transform: translateY(0);}
         }
 
         * {

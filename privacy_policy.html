@@ -1,74 +1,115 @@
 <!DOCTYPE html>
-<body>
-        <link rel="stylesheet" href="style3.css">
-    <title>
-        Privacy Policy
-    </title>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy</title>
+    <link rel="stylesheet" href="style3.css">
     <style>
         body {
-            background: #333;
+            background: linear-gradient(135deg, #232526 0%, #414345 100%);
+            color: #f5f5f7;
+            font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 700px;
+            margin: 40px auto;
+            background: rgba(34, 40, 49, 0.95);
+            border-radius: 18px;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            padding: 40px 32px 32px 32px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.7rem;
+            margin-bottom: 32px;
+            letter-spacing: 1px;
+            background: linear-gradient(90deg, #3b82f6, #a3ffa3, #3b82f6);
+            background-size: 200% 100%;
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            -webkit-text-fill-color: transparent;
+            animation: gradientMove 3s linear infinite;
+        }
+        .policy-section {
+            margin-bottom: 28px;
+            padding: 18px 20px;
+            background: rgba(60, 70, 90, 0.25);
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+        }
+        .policy-section span.gradient {
+            background: linear-gradient(270deg, #3b82f6, #a3ffa3, #3b82f6, #a3ffa3,#3b82f6);
+            background-size: 400% 100%;
+            animation: gradientMove 2s linear infinite;
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            -webkit-text-fill-color: transparent;
+            font-weight: bold;
+        }
+        #backbutton {
+            margin-top: 30px;
+            padding: 12px 36px;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 25px;
+            background: linear-gradient(90deg, #3b82f6 0%, #a3ffa3 100%);
+            color: #232526;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 16px rgba(59,130,246,0.15);
+            transition: background 0.3s, color 0.3s, transform 0.2s;
+        }
+        #backbutton:hover {
+            background: linear-gradient(90deg, #a3ffa3 0%, #3b82f6 100%);
+            color: #fff;
+            transform: translateY(-2px) scale(1.04);
+        }
+        @keyframes gradientMove {
+            0% { background-position: 0% 0%; }
+            100% { background-position: 100% 0%; }
+        }
+        @media (max-width: 800px) {
+            .container {
+                padding: 18px 8px 18px 8px;
+            }
+            h1 {
+                font-size: 2rem;
+            }
         }
     </style>
-    <head>
-        <br>
-        <h1 style="color: white; font-family: Arial, Helvetica, sans-serif; text-align: center;">
-            Privacy Policy
-        </h1>
-        <div text-align="center" class="parentdiv" style="color: white; font-family: Arial, Helvetica, sans-serif; margin: 20px; ">
-            <div class="childdiv"><a style="text-decoration: none; color: inherit; font-family: Arial, Helvetica, sans-serif;">
-                <span style="color: white;">
-                    1. Consent to Browser Tab Overload By accessing or using our Service, you expressly consent to the Service opening thousands of new browser tabs in your current open window. These tabs may contain various content, such as advertisements, promotional materials, or other web pages. You acknowledge and agree that this action is designed to create significant lag, make it difficult or impossible to close the browser window, and impair the ability to use other browser functions. This is the core functionality of the Service and may severely impact your device's performance or usability during use.
-                </span>
-            </a>
-        <br>
-            <p style="text-decoration: none; color: inherit; font-family: Arial, Helvetica, sans-serif;">
-                <span style="color: white;">
-                    2. No Liability for Device Damage or Data Loss You acknowledge and agree that the Service may cause damage to your device, including but not limited to overheating, hardware failure, or data loss. We shall not be liable for any such damage, loss of data, or any other issues arising from the use of the Service. You use the Service at your own risk.
-                </span>
-            </p>
-        <br>
-            <p style="text-decoration: none; color: inherit; font-family: Arial, Helvetica, sans-serif;">
-                <span style="color: white;">
-                    3. No Refunds or Compensation You acknowledge that the Service is provided "as is" and that we do not offer any refunds or compensation for any issues, damages, or inconveniences caused by the Service. By using the Service, you agree to waive any right to refunds or compensation. While after downloading, you may happen you riceave high amounts of rickrolls simmilar to a DDOS attack. 
-                </span>
-            </p>
-        <br>
-            <p style="text-decoration: none; color: inherit; font-family: Arial, Helvetica, sans-serif;">
-                <span style="color: white;">
-                    4. Your password will be needed, any loss to your bank account, security account, or any other account 
-                     <span style="
-                    background: linear-gradient(270deg, #3b82f6, #a3ffa3, #3b82f6, #a3ffa3,#3b82f6);
-                    background-size: 400% 100%;
-                    animation: gradientMove 4s ease-in-out infinite;
-                    background-size: 200% 100%;
-                    background-position: 0% 0%;
-                    -webkit-background-clip: text;
-                    -webkit-text-fill-color: transparent;
-                    background-clip: text;
-                    color: transparent;
-                    animation: gradientMove 2s linear infinite;
-                    display: inline-block;
-                ">
-                    is not our responsibility
-                </span>
-                </span> 
-                <span style="color: white;">. You are responsible for your own actions and we are not liable for any loss of money, data, or anything else.
-
-                </span>
-                <style>
-                @keyframes gradientMove {
-                    0% { background-position: 0% 0%; }
-                    100% { background-position: 100% 0%; }
-                }
-                </style>
-            </p>
-            </div>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <div class="policy-section">
+            <strong>1. Consent to Browser Tab Overload</strong><br>
+            By accessing or using our Service, you expressly consent to the Service opening thousands of new browser tabs in your current open window. These tabs may contain various content, such as advertisements, promotional materials, or other web pages. You acknowledge and agree that this action is designed to create significant lag, make it difficult or impossible to close the browser window, and impair the ability to use other browser functions. This is the core functionality of the Service and may severely impact your device's performance or usability during use.
         </div>
-        <br>
-        <div style="text-align: center; color: white; font-family: Arial, Helvetica, sans-serif;">
-        <button id="backbutton" class="dc" onclick="window.open('signup.html')">
-            Back to Sign Up
-        </button>
+        <div class="policy-section">
+            <strong>2. No Liability for Device Damage or Data Loss</strong><br>
+            You acknowledge and agree that the Service may cause damage to your device, including but not limited to overheating, hardware failure, or data loss. We shall not be liable for any such damage, loss of data, or any other issues arising from the use of the Service. You use the Service at your own risk.
         </div>
-    </head>
+        <div class="policy-section">
+            <strong>3. No Refunds or Compensation</strong><br>
+            You acknowledge that the Service is provided "as is" and that we do not offer any refunds or compensation for any issues, damages, or inconveniences caused by the Service. By using the Service, you agree to waive any right to refunds or compensation. While after downloading, you may happen you riceave high amounts of rickrolls simmilar to a DDOS attack.
+        </div>
+        <div class="policy-section">
+            <strong>4. Password and Account Responsibility</strong><br>
+            Your password will be needed, any loss to your bank account, security account, or any other account 
+            <span class="gradient">is not our responsibility</span>.
+            You are responsible for your own actions and we are not liable for any loss of money, data, or anything else.
+        </div>
+        <div style="text-align: center;">
+            <button id="backbutton" onclick="window.open('signup.html')">
+                Back to Sign Up
+            </button>
+        </div>
+    </div>
 </body>
+</html>
