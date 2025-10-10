@@ -49,6 +49,7 @@
             background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1, #96ce79);
             background-size: 400%;
             -webkit-background-clip: text;
+            background-clip: text;
             -webkit-text-fill-color: transparent;
             animation: gradient 5s ease infinite;
         }
@@ -144,6 +145,61 @@
             100% { background-position: 400% 0%; }
         }
 
+        .cut-mask {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 100;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .cut-mask .cut {
+            position: absolute;
+            left: 0;
+            width: 100vw;
+            height: 0;
+            top: 50%;
+            border-top: 3px solid #fff;
+            box-shadow: 0 0 20px 2px #0ff, 0 0 40px 4px #0f0;
+            background: transparent;
+            transform: translateY(-50%);
+            animation: cut-reveal 1.2s cubic-bezier(.77,0,.18,1) forwards;
+        }
+        .cut-mask .cover-top,
+        .cut-mask .cover-bottom {
+            position: absolute;
+            left: 0;
+            width: 100vw;
+            background: #333;
+            z-index: 1;
+        }
+        .cut-mask .cover-top {
+            top: 0;
+            height: 50vh;
+            animation: cover-top-move 1.2s cubic-bezier(.77,0,.18,1) forwards;
+        }
+        .cut-mask .cover-bottom {
+            bottom: 0;
+            height: 50vh;
+            animation: cover-bottom-move 1.2s cubic-bezier(.77,0,.18,1) forwards;
+        }
+
+        @keyframes cut-reveal {
+            0% { height: 0; opacity: 1; }
+            30% { height: 3px; opacity: 1; }
+            100% { height: 3px; opacity: 0; }
+        }
+        @keyframes cover-top-move {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-100%); }
+        }
+        @keyframes cover-bottom-move {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(100%); }
+        }
+
         br {
             position: relative;
             z-index: 1;
@@ -152,6 +208,11 @@
 </head>
 <body>
     <canvas id="matrix-canvas"></canvas>
+    <div class="cut-mask">
+        <div class="cover-top"></div>
+        <div class="cut"></div>
+        <div class="cover-bottom"></div>
+    </div>
     <h1>
         <span class="gradient-text">Thanks</span> 
         <span class="white-text">For Signing Up</span>
